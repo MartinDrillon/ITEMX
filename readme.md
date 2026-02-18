@@ -10,7 +10,6 @@ ITEMX est un clavier en deux parties de 46 touches fonctionnant avec [ZMK](htt
 C’est la quatrième itération d’un projet dont le but est de créer un clavier ergonomique ayant 5 touches de pouces par main et utilisant une répartition des caractères adaptés du [BÉPO](https://bepo.fr/wiki/Accueil).
 
 
-_Bien que cette version soit parfaitement fonctionnelle, il demeure quelques défauts. Une cinquième version devrait voir le jour prochainement._
 
 
 ***
@@ -26,7 +25,7 @@ _Bien que cette version soit parfaitement fonctionnelle, il demeure quelques dé
 ***
 
 
-Ce clavier fonctionne avec une disposition dérivée du BÉPO. Pour être exact, il s’agit d’une adaptation du travail de Kawamashi publié [ici](https://forum.bepo.fr/viewtopic.php?id=1696). Après presque deux ans d’utilisation, il ne fait aucun doute pour moi que cette disposition est très largement supérieure à l’azerty pour la frappe du français (et de tout type de langage), autant en termes de confort que de rapidité. Le seul avantage indéniable à l’azerty est celui de l’habitude et de la relative difficulté à apprendre une nouvelle disposition.
+Ce clavier fonctionne avec une disposition dérivée du BÉPO. Pour être exact, il s’agit d’une adaptation du travail de Kawamashi publié [ici](https://forum.bepo.fr/viewtopic.php?id=1696). Après presque deux ans d’utilisation, il ne fait aucun doute pour moi que cette disposition est très largement supérieure à l’azerty pour la frappe du français (et de l’anglais, même si ce n’est pas son but), autant en termes de confort que de rapidité. Le seul avantage indéniable à l’azerty est celui de l’habitude et de la relative difficulté à apprendre une nouvelle disposition.
 
 
 Sa particularité, par rapport à d’autres claviers ergonomiques ([KYRIA](https://github.com/foostan/crkbd), [LILY58](https://github.com/kata0510/Lily58)...) dont il s’inspire, est d’avoir au total 10 touches de pouces toutes accessibles en déplaçant uniquement le doigt et non l’ensemble de la main (touch typing). Une touche de pouce spécifique peut être attribuée pour chaque modifiers de base (shift, ctrl, alt pour la main gauche et shift, altgr, win pour la droite) en plus de quelques caractères fréquents. Cela permet d’utiliser la moitié gauche du clavier comme un macropad lors de l’utilisation de logiciels de DAO/CAO nécessitant un usage intensif de combinaison à base de schift, ctrl, alt, alt+ctrl plus simplement qu’avec l’usage de mod-tap, hold-tap, homerows mods... (voir la documentation de [ZMK](https://zmk.dev/docs) sur les comportements possibles)
